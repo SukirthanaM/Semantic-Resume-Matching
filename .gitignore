@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.streamlit/secrets.toml
+app_backup.py
+app_single_job_backup.py
+datasets/
+processed_data/
