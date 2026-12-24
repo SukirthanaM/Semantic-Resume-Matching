@@ -1,28 +1,46 @@
-## Title of the Project
-Small description about the project like one below
-The integration of a chatbot within a hostel booking system, aimed at streamlining the reservation process for students and improving the overall user experience.
-
+## Enhancing Resume–Job Description Matching Using Transformer-Based Semantic Similarity: A Comparative Study
+An AI-powered resume–job description matching system that uses Natural Language Processing (NLP) and semantic similarity techniques to analyse resumes, compare them with job descriptions, rank candidates, and identify relevant skills and skill gaps using multiple machine learning and transformer-based approaches.
 ## About
 <!--Detailed Description about the project-->
-Tailored Chatbot for Hostel Booking System is a project designed to integrate a chatbot that leverages advanced natural language processing techniques to understand and respond to user queries to the hostel booking system. Traditional hostel booking processes are often time-consuming and involve manual searches and extensive communication with hostel staff. This project seeks to overcome these challenges by creating an easy-to-use chatbot interface that assists students in addressing inquiries.
+Enhancing Resume–Job Description Matching Using Transformer-Based Semantic Similarity is a project developed to improve the traditional resume screening process using Artificial Intelligence and Natural Language Processing.
+
+Traditional resume screening methods mainly depend on keyword matching, which may fail to identify relevant candidates when different words are used to describe similar skills or qualifications.
+
+This project addresses this limitation by implementing and comparing three approaches: TF-IDF with Cosine Similarity, Word Embeddings using spaCy, and Sentence-BERT (SBERT).
+
+The system extracts information from uploaded resumes, analyses job descriptions, calculates similarity scores, and ranks resumes based on their relevance. It also performs requirement-level analysis by identifying Strong, Moderate, Weak, and Missing requirements and displaying supporting evidence from resumes.
+
+The application is developed using Streamlit and provides interactive visualizations, model comparisons, and downloadable analysis results.
 
 ## Features
 <!--List the features of the project as shown below-->
-- Implements advance neural network method.
-- A framework based application for deployment purpose.
-- High scalability.
-- Less time complexity.
-- A specific scope of Chatbot response model, using json data format.
-
+- Implements three different resume matching approaches: TF-IDF, Word Embeddings, and SBERT.
+- Uses transformer-based semantic similarity to understand the contextual meaning of text.
+- Supports PDF, DOCX, and TXT resume formats.
+- Automatically extracts and preprocesses resume content.
+- Calculates similarity scores using Cosine Similarity.
+- Compares one resume against multiple job descriptions.
+- Ranks job descriptions based on model-wise matching scores.
+- Performs requirement-level analysis.
+- Classifies requirements as Strong, Moderate, Weak, and Missing.
+- Identifies relevant supporting evidence from resumes.
+- Provides interactive charts and visual comparisons.
+- Allows users to download analysis results in CSV format.
+- Uses Streamlit as a framework for interactive web application deployment.
 ## Requirements
-<!--List the requirements of the project as shown below-->
-* Operating System: Requires a 64-bit OS (Windows 10 or Ubuntu) for compatibility with deep learning frameworks.
-* Development Environment: Python 3.6 or later is necessary for coding the sign language detection system.
-* Deep Learning Frameworks: TensorFlow for model training, MediaPipe for hand gesture recognition.
-* Image Processing Libraries: OpenCV is essential for efficient image processing and real-time hand gesture recognition.
-* Version Control: Implementation of Git for collaborative development and effective code management.
-* IDE: Use of VSCode as the Integrated Development Environment for coding, debugging, and version control integration.
-* Additional Dependencies: Includes scikit-learn, TensorFlow (versions 2.4.1), TensorFlow GPU, OpenCV, and Mediapipe for deep learning tasks.
+
+- **Operating System:** Requires a 64-bit operating system such as Windows 10/11 or Ubuntu.
+- **Programming Language:** Python 3.11 or a compatible version.
+- **Development Environment:** Visual Studio Code (VS Code) for coding, debugging, and application development.
+- **Application Framework:** Streamlit for developing and deploying the interactive web application.
+- **Machine Learning Libraries:** Scikit-learn for TF-IDF vectorization and similarity calculations.
+- **Natural Language Processing:** spaCy for text processing and word embeddings.
+- **Transformer Model:** Sentence-BERT (SBERT), using the `all-MiniLM-L6-v2` model for generating semantic sentence embeddings.
+- **Data Processing Libraries:** Pandas and NumPy for data manipulation and numerical operations.
+- **Visualization Libraries:** Plotly and Matplotlib for displaying matching results and analytical insights.
+- **Document Processing Libraries:** PyMuPDF and python-docx for extracting text from PDF and DOCX files.
+- **Additional Dependencies:** PyArrow and other required Python packages listed in `requirements.txt`.
+- **Version Control:** Git and GitHub for source code management and collaborative development.
 
 ## System Architecture
 <!--Embed the system architecture diagram as shown below-->
@@ -33,27 +51,41 @@ Tailored Chatbot for Hostel Booking System is a project designed to integrate a 
 ## Output
 
 <!--Embed the Output picture at respective places as shown below as shown below-->
-#### Output1 - Name of the output
+#### Output1 - Application Dashboard
+<img width="1917" height="1136" alt="image" src="https://github.com/user-attachments/assets/e99c0c0a-55ee-468c-8baa-43799c0f1e0d" />
 
-![Screenshot 2023-11-25 134037](https://github.com/<<yourusername>>/Hand-Gesture-Recognition-System/assets/75235455/8c2b6b5c-5ed2-4ec4-b18e-5b6625402c16)
+#### Output2 - Resume Analysis
+<img width="1917" height="1133" alt="image" src="https://github.com/user-attachments/assets/2d43228a-9fcb-47c8-a31e-ff450b068027" />
 
-#### Output2 - Name of the output
-![Screenshot 2023-11-25 134253](https://github.com/<<yourusername>>/Hand-Gesture-Recognition-System/assets/75235455/5e05c981-05ca-4aaa-aea2-d918dcf25cb7)
+#### Output3 - Requirement Analysis
+<img width="1917" height="1131" alt="image" src="https://github.com/user-attachments/assets/760e8c03-157f-419e-8971-43a0068632a6" />
 
-Detection Accuracy: 96.7%
-Note: These metrics can be customized based on your actual performance evaluations.
+#### Output4 - Job Description Ranking
+<img width="1917" height="1136" alt="image" src="https://github.com/user-attachments/assets/5304b2a5-d0d7-465a-8915-17f5659ea55e" />
 
+#### Output5 - Model Comparison
+<img width="1905" height="1136" alt="image" src="https://github.com/user-attachments/assets/603796c7-bf24-4dcb-9af3-3c4bd274ef47" />
+
+#### Output6 - Overall Insights
+<img width="1917" height="1125" alt="image" src="https://github.com/user-attachments/assets/76202c36-946d-4021-a7a4-ad325349a827" />
+
+## Note 
+Similarity scores represent textual relevance and do not indicate a candidate's probability of being hired. The system is intended to support resume analysis and job matching, not replace human recruitment decisions.
 
 ## Results and Impact
 <!--Give the results and impact as shown below-->
-The Sign Language Detection System enhances accessibility for individuals with hearing and speech impairments, providing a valuable tool for inclusive communication. The project's integration of computer vision and deep learning showcases its potential for intuitive and interactive human-computer interaction.
+The proposed system improves the resume screening process by combining traditional keyword-based matching with word embeddings and transformer-based semantic similarity.
 
-This project serves as a foundation for future developments in assistive technologies and contributes to creating a more inclusive and accessible digital environment.
+The comparison of TF-IDF, spaCy Word Embeddings, and Sentence-BERT helps analyse how different NLP approaches identify relevant information between resumes and job descriptions.
+
+The requirement-level analysis provides additional insights by identifying matching skills, missing requirements, and supporting evidence from candidate resumes.
+
+This project demonstrates the potential of Artificial Intelligence and Natural Language Processing in developing intelligent recruitment support systems, making resume analysis more efficient, transparent, and informative.
 
 ## Articles published / References
-1. N. S. Gupta, S. K. Rout, S. Barik, R. R. Kalangi, and B. Swampa, “Enhancing Heart Disease Prediction Accuracy Through Hybrid Machine Learning Methods ”, EAI Endorsed Trans IoT, vol. 10, Mar. 2024.
-2. A. A. BIN ZAINUDDIN, “Enhancing IoT Security: A Synergy of Machine Learning, Artificial Intelligence, and Blockchain”, Data Science Insights, vol. 2, no. 1, Feb. 2024.
-
-
+1. N. Reimers and I. Gurevych, "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks," Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing, 2019.
+2. K. S. Jones, "A Statistical Interpretation of Term Specificity and Its Application in Retrieval," Journal of Documentation, vol. 28, no. 1, pp. 11–21, 1972.
+3. J. Ramos, "Using TF-IDF to Determine Word Relevance in Document Queries," Proceedings of the First Instructional Conference on Machine Learning, 2003.
+4. Honnibal, M., & Montani, I. (2017). spaCy 2: Natural language understanding with Bloom embeddings, convolutional neural networks and incremental parsing.
 
 
